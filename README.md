@@ -1,4 +1,4 @@
-![Back to School](https://github.com)
+![Back to School](banner.png)
 
 Как распаковать и установить карту:
 СКАЧИВАТЬ ТОЛЬКО ОДИН ФАЙЛ (Back to School) ИЗ РАЗДЕЛА ASSETS НИЖЕ
